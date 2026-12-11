@@ -1,0 +1,9 @@
+<svg width="58" height="51" viewBox="0 0 58 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="2.5415" y="1.875" width="34.7833" height="33.65" rx="2.125" fill="#F8FAFC" stroke="#0F172A" stroke-width="3.75" stroke-dasharray="8 8"/>
+<foreignObject x="-4.66699" y="-11" width="90" height="90"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(14px);clip-path:url(#bgblur_0_254_5573_clip_path);height:100%;width:100%"></div></foreignObject><path data-figma-bg-blur-radius="28" d="M40.333 51C49.7218 51 57.333 43.3888 57.333 34C57.333 24.6112 49.7218 17 40.333 17C30.9442 17 23.333 24.6112 23.333 34C23.333 43.3888 30.9442 51 40.333 51Z" fill="#F1F5F9"/>
+<path d="M36.9331 28.9C36.9331 27.0222 38.4553 25.5 40.3331 25.5C42.2109 25.5 43.7331 27.0222 43.7331 28.9C43.7331 29.5769 43.5354 30.2075 43.1944 30.7374C42.1783 32.3165 40.3331 33.8222 40.3331 35.7V36.55" stroke="#0F172A" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M40.3193 42.5H40.3338" stroke="#0F172A" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<clipPath id="bgblur_0_254_5573_clip_path" transform="translate(4.66699 11)"><path d="M40.333 51C49.7218 51 57.333 43.3888 57.333 34C57.333 24.6112 49.7218 17 40.333 17C30.9442 17 23.333 24.6112 23.333 34C23.333 43.3888 30.9442 51 40.333 51Z"/>
+</clipPath></defs>
+</svg>

@@ -1,0 +1,28 @@
+<svg width="40" height="40" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_555_4192)">
+<g filter="url(#filter0_d_555_4192)">
+<path d="M7.05254 6.15331C7.14277 5.29291 8.05147 4.76467 8.85774 5.10392L17.8343 8.88088C24.2472 11.5792 24.8213 20.3302 18.8144 23.8221C12.8075 27.314 5.33031 22.5759 6.04798 15.7324L7.05254 6.15331Z" fill="url(#paint0_linear_555_4192)"/>
+<path d="M8.66382 5.56478L8.84257 5.13997L8.66383 5.56478L17.6404 9.34174C23.6749 11.8809 24.2116 20.1063 18.5631 23.3898C12.8978 26.6832 5.87172 22.2072 6.54526 15.7845L7.54981 6.20545C7.60419 5.68691 8.15901 5.35238 8.66382 5.56478Z" stroke="white"/>
+</g>
+<path d="M15.5208 19.125C15.9279 19.125 16.1314 19.125 16.297 19.0748C16.6699 18.9617 16.9617 18.6699 17.0748 18.297C17.125 18.1314 17.125 17.9279 17.125 17.5208M17.125 15.4792C17.125 15.0721 17.125 14.8686 17.0748 14.703C16.9617 14.3301 16.6699 14.0383 16.297 13.9252C16.1314 13.875 15.9279 13.875 15.5208 13.875M13.4792 19.125C13.0721 19.125 12.8686 19.125 12.703 19.0748C12.3301 18.9617 12.0383 18.6699 11.9252 18.297C11.875 18.1314 11.875 17.9279 11.875 17.5208M11.875 15.4792C11.875 15.0721 11.875 14.8686 11.9252 14.703C12.0383 14.3301 12.3301 14.0383 12.703 13.9252C12.8686 13.875 13.0721 13.875 13.4792 13.875" stroke="white" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_d_555_4192" x="1.62" y="0.62" width="27" height="30" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="0.62" dy="0.62"/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0941176 0 0 0 0 0.129412 0 0 0 0 0.254902 0 0 0 0.4 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_555_4192"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_555_4192" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_555_4192" x1="14.5" y1="5" x2="14.5" y2="31.3107" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E5E7EB"/>
+<stop offset="1" stop-color="#9CA3AF"/>
+</linearGradient>
+<clipPath id="clip0_555_4192">
+<rect width="30" height="30" fill="white"/>
+</clipPath>
+</defs>
+</svg>

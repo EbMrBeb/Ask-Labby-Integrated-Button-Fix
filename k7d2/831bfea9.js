@@ -1,0 +1,1 @@
+import"./78fecebd.js";import{_ as t,f as a,i as e,l as s,p as i,t as m,y as p}from"./27c2d13a.js";import{t as c}from"./c6271b27.js";function f(n,r){t(r).then(()=>{const o=document.getElementById("app");o&&p(i(a,{value:n.branding,children:i(s,{value:n.config,children:i(e,{})})}),o)})}f(m,c);
